@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: aura-cinema-app
+    name: streamm-app
     env: python
     healthCheckPath: /health
     buildCommand: "cd frontend && npm install && npm run build && cd ../backend && pip install -r requirements.txt"

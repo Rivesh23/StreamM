@@ -14,7 +14,7 @@ jobs:
         run: |
           URL="${{ secrets.RENDER_APP_URL }}"
           if [ -z "$URL" ]; then
-            URL="https://aura-cinema-app.onrender.com/health"
+            URL="https://streamm-app.onrender.com/health"
           fi
           echo "Pinging Render health endpoint at $URL..."
           STATUS_CODE=$(curl -s -o /dev/null -w "%{http_code}" "$URL")
